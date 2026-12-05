@@ -1,0 +1,85 @@
+# =========================
+# C Build Artifacts
+# =========================
+
+# オブジェクトファイル
+*.o
+*.obj
+
+# ライブラリ
+*.a
+*.so
+*.so.*
+*.dll
+*.lib
+*.dylib
+
+# プログラム実行ファイル
+*.out
+*.exe
+*.elf
+
+# デバッグシンボル
+*.dSYM/
+*.pdb
+
+# LLVM関連
+*.bc
+
+# =========================
+# Build Directories
+# =========================
+
+build/
+bin/
+dist/
+Debug/
+Release/
+
+# =========================
+# CMake
+# =========================
+
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+CTestTestfile.cmake
+Makefile
+
+# =========================
+# Autotools
+# =========================
+
+autom4te.cache/
+aclocal.m4
+configure
+config.log
+config.status
+
+# =========================
+# VS Code
+# =========================
+
+#.vscode/
+
+# launch.json を共有したい場合は以下を利用
+.vscode/*
+!.vscode/launch.json
+!.vscode/tasks.json
+
+# =========================
+# Temporary Files
+# =========================
+
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# =========================
+# Logs
+# =========================
+
+*.log
