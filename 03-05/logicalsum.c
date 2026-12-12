@@ -7,4 +7,5 @@ int main(void) {
 	} else {
 		printf("料金が必要です\n");
 	}
+	return 0;
 }
